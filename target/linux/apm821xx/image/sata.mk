@@ -22,6 +22,10 @@ define Device/wd_mybooklive
   IMAGE/factory.img.gz := boot-script | boot-img | hdd-img | libdeflate-gzip
   IMAGE/sysupgrade.img.gz := boot-script | boot-img | hdd-img | libdeflate-gzip | append-metadata
   ARTIFACT/apollo3g.dtb := export-dtb
+  DEVICE_COMPAT_VERSION := 2.0
+  DEVICE_COMPAT_MESSAGE := The boot and root partitions have been enlarged. \
+       Upgrading rewrites the partition table and destroys other partitions \
+       on the disk, including data partitions. Back up your data first.
 endef
 
 TARGET_DEVICES += wd_mybooklive
